@@ -3,7 +3,7 @@ import pandas as pd
 from database.consultas import get_all_clientes, create_cliente, delete_cliente, get_connection
 
 def update_cliente(id_cliente, nombre, apellido, email, telefono, direccion):
-    """Función auxiliar para actualizar cliente (Agregala aquí o en consultas.py)"""
+    """Función auxiliar para actualizar cliente (Agregar acá o en consultas.py)"""
     conn = get_connection()
     if conn:
         try:
@@ -45,7 +45,7 @@ def clientes_page():
     # Diccionario: "Nombre Apellido" -> ID
     mapa_clientes = {f"{c['nombre']} {c['apellido']} (ID: {c['id_clientes']})": c for c in lista_clientes} if lista_clientes else {}
 
-    # --- PESTAÑA 2: MODIFICAR (Lo que pidió Mauri) ---
+    # --- PESTAÑA 2: MODIFICAR (reciente) ---
     with tab2:
         if mapa_clientes:
             seleccionado = st.selectbox("Seleccionar Cliente a Editar", list(mapa_clientes.keys()))
@@ -68,7 +68,7 @@ def clientes_page():
         else:
             st.warning("No hay clientes para editar.")
 
-    # --- PESTAÑA 3: ELIMINAR (Intuitivo) ---
+    # --- PESTAÑA 3: ELIMINAR (codigo reciente para ser más intuitivo) ---
     with tab3:
         if mapa_clientes:
             a_borrar = st.selectbox("Seleccionar Cliente a Eliminar", list(mapa_clientes.keys()), key="borrar_cli")

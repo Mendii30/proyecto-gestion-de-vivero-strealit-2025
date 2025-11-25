@@ -43,7 +43,7 @@ def plantas_page():
                     st.success("Planta guardada")
                     st.rerun()
 
-    # --- PESTAÑA 2: EDITAR (Lo que pidió Mauri) ---
+    # --- PESTAÑA 2: MODIFICAR (reciente) ---
     with tab2:
         if mapa_plantas:
             p_sel = st.selectbox("Elegir Planta", list(mapa_plantas.keys()))
@@ -69,7 +69,7 @@ def plantas_page():
         else:
             st.info("No hay plantas para editar.")
 
-    # --- PESTAÑA 3: ELIMINAR ---
+    # --- PESTAÑA 3: ELIMINAR (codigo reciente para ser más intuitivo) ---
     with tab3:
         if mapa_plantas:
             borrar_sel = st.selectbox("Elegir Planta a Borrar", list(mapa_plantas.keys()), key="del_planta")

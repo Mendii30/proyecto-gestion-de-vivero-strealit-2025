@@ -13,7 +13,7 @@ def main():
 
     # --- LÓGICA DE LOGIN / REGISTRO ---
     if not st.session_state.logged_in:
-        st.title("🔐 Sistema de Gestión - Acceso Seguro")
+        st.title("🔐 Sistema de Gestión de usuarios - Acceso Seguro")
         st.markdown("---")
         
         col1, col2, col3 = st.columns([1, 2, 1])
@@ -94,7 +94,6 @@ def main():
 
         # Pie de página
         st.markdown("---")
-        st.caption("Sistema de Gestión de Vivero v1.0 | Desarrollado con Streamlit y MySQL")
-
+        st.caption("Sistema de Gestión de ventas de Vivero | Desarrollado con Streamlit y MySQL para Introducción a la Programación y Gestión y Administración de Bases de Datos 2025")
 if __name__ == "__main__":
     main()
