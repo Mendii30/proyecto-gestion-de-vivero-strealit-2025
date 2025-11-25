@@ -211,7 +211,7 @@ def registrar_venta_db(id_cliente, total, carrito):
     return False, 0
 
 # ==========================================
-# 📊 SECCIÓN HISTORIAL (ESTA ES LA QUE TE FALTA)
+# 📊 SECCIÓN HISTORIAL 
 # ==========================================
 def get_historial_ventas():
     """Trae las últimas 5 ventas con fecha y cliente."""
